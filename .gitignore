@@ -1,0 +1,8 @@
+/Builds/
+/Resources/
+/JuceLibraryCode/
+*.xcworkspace
+*.vst3
+*.exe
+*.lib
+*.a
